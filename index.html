@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kalkulator — Gabrielle</title>
+
+  <!-- Font Poppins untuk tampilan elegan tapi simpel -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Koneksi ke file CSS (letakkan file style.css di folder yang sama) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Layout pusat halaman: membuat kalkulator berada di tengah layar -->
+  <main class="page">
+    <!-- Kotak kalkulator -->
+    <section class="calculator">
+      <!-- Header kecil di kiri atas: Nama dan NIM sesuai permintaan -->
+      <div class="calc-header">
+        <div class="name">Gabrielle Dorasima Manullang</div>
+        <div class="nim">1710624047</div>
+      </div>
+
+      <!-- Gambar status (bisa berubah lewat JS saat sukses/error) -->
+      <img id="statusImage" class="status-image" src="https://placehold.co/400x40/9AE6B4/064E3B?text=Kalkulator" alt="Status Kalkulator">
+
+      <!-- Layar/Display kalkulator -->
+      <div class="display-wrap">
+        <input id="display" class="display" type="text" readonly placeholder="0" />
+      </div>
+
+      <!-- Tombol-tombol kalkulator; atribut data-value menyimpan nilai yang akan dipakai JS -->
+      <div class="keys">
+        <button data-value="C" class="key action">C</button>
+        <button data-value="DEL" class="key action">DEL</button>
+        <button data-value="%" class="key action">%</button>
+        <button data-value="/" class="key op">/</button>
+
+        <button data-value="7" class="key">7</button>
+        <button data-value="8" class="key">8</button>
+        <button data-value="9" class="key">9</button>
+        <button data-value="*" class="key op">*</button>
+
+        <button data-value="4" class="key">4</button>
+        <button data-value="5" class="key">5</button>
+        <button data-value="6" class="key">6</button>
+        <button data-value="-" class="key op">-</button>
+
+        <button data-value="1" class="key">1</button>
+        <button data-value="2" class="key">2</button>
+        <button data-value="3" class="key">3</button>
+        <button data-value="+" class="key op">+</button>
+
+        <button data-value="0" class="key wide">0</button>
+        <button data-value="." class="key">.</button>
+        <button data-value="=" class="key equals">=</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Koneksi ke file JavaScript (letakkan file script.js di folder yang sama) -->
+  <script src="script.js"></script>
+</body>
+</html>
